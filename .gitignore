@@ -25,3 +25,5 @@ dist-ssr
 
 # Local credentials
 .env
+
+!.env.example
