@@ -72,7 +72,7 @@ Jammming is a React web application that connects to the Spotify API, allowing u
 
 3. **Create environment variables**
 
-   Create a `.env` file in the root directory:
+   Copy `.env.example` to `.env` in the root directory (`cp .env.example .env`). No client secret is needed: the app uses the PKCE flow.
 
    ```env
    VITE_SPOTIFY_CLIENT_ID=your_spotify_client_id
@@ -130,7 +130,7 @@ jammming/
 │   ├── App.jsx
 │   ├── App.css
 │   └── main.jsx
-├── .env
+├── .env.example
 ├── index.html
 ├── package.json
 └── vite.config.js
